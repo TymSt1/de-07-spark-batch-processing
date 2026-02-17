@@ -1,0 +1,44 @@
+# =============================================================================
+# Project 7: Apache Spark — Batch Processing at Scale
+# =============================================================================
+
+# ----- Data files (too large for Git) -----
+data/raw/
+data/processed/
+
+# ----- Spark logs & temp files -----
+*.log
+spark-warehouse/
+metastore_db/
+derby.log
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+.venv/
+venv/
+
+# ----- Jupyter -----
+notebooks/.ipynb_checkpoints/
+.ipynb_checkpoints/
+
+# ----- Docker -----
+.docker/
+
+# ----- IDE -----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ----- OS -----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----- Environment -----
+# .env is committed (contains only port/resource config, no secrets)
